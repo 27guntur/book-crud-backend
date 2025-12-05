@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "jitera-mcp": {
+      "type": "http",
+      "url": "https://kong-proxy-pilot.jitera.app/boost-05/mcp",
+      "headers": {
+        "Authorization": "Bearer a6ddeed111c5e829e5005220d7230d8f3b0dcba616dc658c2e842bed782e8f0c"
+      }
+    }
+  }
+}
